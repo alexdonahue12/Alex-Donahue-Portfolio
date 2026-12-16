@@ -13,61 +13,76 @@
 </head>
 <body id="top">
 
-  <header class="container">
+  <header class="cs-wrap">
     <nav class="site-nav" aria-label="Main">
       <a class="site-nav__name" href="index.html">Alex Donahue</a>
       <div class="site-nav__links">
-        <a href="index.html#projects">Case studies</a>
+        <a class="cs-nav-secondary" href="index.html#projects">Case studies</a>
         <a class="button" href="mailto:alexjdonahue@charter.net">Let&rsquo;s work together</a>
       </div>
     </nav>
   </header>
 
-  <main class="container">
+  <main>
 
-    <section class="case-hero">
+    <!-- Intro -->
+    <section class="cs-wrap cs-intro">
+      <h1 class="cs-title">Christmas ABC&rsquo;s</h1>
+      <p class="cs-summary">A themed display typeface and type specimen book pairing each letter with a holiday word.</p>
+
+      <ul class="cs-tags" aria-label="Disciplines">
+        <li><img src="icons/print.svg" alt="">Print Design</li>
+      </ul>
+    </section>
+
+    <div class="cs-wide cs-hero">
       <img src="images/abc_mockuplong.webp" alt="Christmas display typeface specimen book spread">
-    </section>
+    </div>
 
-    <ul class="tags" aria-label="Disciplines">
-      <li><img class="tags__icon tags__icon--tall" src="icons/print.svg" alt="">Print Design</li>
-    </ul>
-
-    <section class="case-section">
-      <h2>Project Brief</h2>
-      <p>For this project, the brief was to design a themed display typeface and put it to use in a 
-        type specimen book. I chose a Christmas theme and paired each of the 26 letters with its own 
-        holiday word (A for Angels, B for Bethlehem) and a matching line illustration, so the book 
-        would double as a small alphabet story rather than just a character showcase.</p>
-      <p>I anchored the alphabet in a shared ornament-inspired structure with consistent stroke 
-        contrast and a recurring flourish language, so each letter’s individuality reads as 
-        variation within one system, not a break from it. The book is set in a traditional red, 
-        green, and gold palette, with framed pages, ribbon banners, and page tabs that give it a 
-        finished, storybook feel.</p>
-    </section>
-
-    <section class="case-section">
-      <h2>Final Design</h2>
-
-
-      <div class="media">
-        <img src="images/abc_1.webp" alt="Christmas ABC’s type specimen book cover">
-        <img src="images/abc_2.webp" alt="A is for Angels and B is for Bethlehem spread">
-        <img src="images/abc_3.webp" alt="D, F, C, and E spread: Decorations, Frankincense, Candy Cane, Elf">
-        <img src="images/abc_4.webp" alt="G is for Gift and H is for Holly spread">
-        <img src="images/abc_5.webp" alt="I, J, K, and L spread">
-        <img src="images/abc_6.webp" alt="M is for Mistletoe and N is for Nutcracker spread">
-        <img src="images/abc_7.webp" alt="O, P, Q, and R spread">
-        <img src="images/abc_8.webp" alt="S is for Snow and T is for Tinsel spread">
-        <img src="images/abc_9.webp" alt="V, W, X, and Y spread">
-        <img src="images/abc_10.webp" alt="Z spread">
-        <img class="media__item--sized" style="--w: 60%;" src="images/abc_poster.webp" alt="Complete Christmas alphabet poster">
+    <!-- Project Brief -->
+    <section class="cs-wrap cs-section">
+      <div class="cs-head">
+        <h2>Project Brief</h2>
+      </div>
+      <div class="cs-text">
+        <p>For this project, the brief was to design a themed display typeface and put it to use in a type specimen book. I chose a Christmas theme and paired each of the 26 letters with its own holiday word (A for Angels, B for Bethlehem) and a matching line illustration, so the book would double as a small alphabet story rather than just a character showcase.</p>
+        <p>I anchored the alphabet in a shared ornament-inspired structure with consistent stroke contrast and a recurring flourish language, so each letter&rsquo;s individuality reads as variation within one system, not a break from it. The book is set in a traditional red, green, and gold palette, with framed pages, ribbon banners, and page tabs that give it a finished, storybook feel.</p>
       </div>
     </section>
 
+    <!-- Final Design -->
+    <section class="cs-wrap cs-section">
+      <div class="cs-head">
+        <h2>Final Design</h2>
+      </div>
+
+      <img class="cs-full cs-img cs-fit" src="images/abc_1.webp" alt="Christmas ABC’s type specimen book cover">
+      <img class="cs-full cs-img cs-fit" src="images/abc_2.webp" alt="A is for Angels and B is for Bethlehem spread">
+      <img class="cs-full cs-img cs-fit" src="images/abc_3.webp" alt="D, F, C, and E spread: Decorations, Frankincense, Candy Cane, Elf">
+      <img class="cs-full cs-img cs-fit" src="images/abc_4.webp" alt="G is for Gift and H is for Holly spread">
+      <img class="cs-full cs-img cs-fit" src="images/abc_5.webp" alt="I, J, K, and L spread">
+      <img class="cs-full cs-img cs-fit" src="images/abc_6.webp" alt="M is for Mistletoe and N is for Nutcracker spread">
+      <img class="cs-full cs-img cs-fit" src="images/abc_7.webp" alt="O, P, Q, and R spread">
+      <img class="cs-full cs-img cs-fit" src="images/abc_8.webp" alt="S is for Snow and T is for Tinsel spread">
+      <img class="cs-full cs-img cs-fit" src="images/abc_9.webp" alt="V, W, X, and Y spread">
+      <img class="cs-full cs-img cs-fit" src="images/abc_10.webp" alt="Z spread">
+      <img class="cs-full cs-img cs-fit" src="images/abc_poster.webp" alt="Complete Christmas alphabet poster">
+    </section>
+
+    <!-- Next case study -->
+    <nav class="cs-wrap cs-next" aria-label="Next case study">
+      <a href="neo-type.html">
+        <span>
+          <span class="cs-next__label">Next case study</span>
+          <span class="cs-next__title">Neo Type</span>
+        </span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </nav>
+
   </main>
 
-  <footer class="container">
+  <footer class="cs-wrap">
     <div class="site-footer">
       <span>Alex Donahue</span>
       <div class="site-footer__contact">

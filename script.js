@@ -6,13 +6,16 @@
    left alone, since a click on them already plays and pauses.
    This file carries its own styles, so it doesn't depend on styles.css. */
 (function () {
-  var items = Array.prototype.slice.call(
-    document.querySelectorAll('.case-hero img, .media img, .media video:not([controls])')
-  );
+  // Old layout (.case-hero, .media) and new layout (.cs-hero, .cs-section, .cs-bleed)
+  var SELECTOR =
+    '.case-hero img, .media img, .media video:not([controls]),' +
+    '.cs-hero img, .cs-section img, .cs-bleed img, .cs-section video:not([controls])';
+
+  var items = Array.prototype.slice.call(document.querySelectorAll(SELECTOR));
   if (!items.length || typeof HTMLDialogElement === 'undefined') return;
 
   var css =
-    '.case-hero img,.media img,.media video:not([controls]){cursor:zoom-in}' +
+    SELECTOR + '{cursor:zoom-in}' +
     '.viewer{position:fixed;inset:0;width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;' +
       'margin:0;padding:0;border:0;overflow:hidden;background:#111010;color:#f4ede2}' +
     '.viewer[open]{display:flex;align-items:center;justify-content:center}' +

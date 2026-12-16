@@ -13,49 +13,71 @@
 </head>
 <body id="top">
 
-  <header class="container">
+  <header class="cs-wrap">
     <nav class="site-nav" aria-label="Main">
       <a class="site-nav__name" href="index.html">Alex Donahue</a>
       <div class="site-nav__links">
-        <a href="index.html#projects">Case studies</a>
+        <a class="cs-nav-secondary" href="index.html#projects">Case studies</a>
         <a class="button" href="mailto:alexjdonahue@charter.net">Let&rsquo;s work together</a>
       </div>
     </nav>
   </header>
 
-  <main class="container">
+  <main>
 
-    <section class="case-hero">
+    <!-- Intro -->
+    <section class="cs-wrap cs-intro">
+      <h1 class="cs-title">No Limits</h1>
+      <p class="cs-summary">A brochure on the history of the PlayStation, organized by console generation.</p>
+
+      <ul class="cs-tags" aria-label="Disciplines">
+        <li><img src="icons/print.svg" alt="">Print Design</li>
+      </ul>
+    </section>
+
+    <div class="cs-wide cs-hero">
       <img src="images/nolimits_mockup.webp" alt="No Limits PlayStation history brochure cover and spreads">
-    </section>
+    </div>
 
-    <ul class="tags" aria-label="Disciplines">
-      <li><img class="tags__icon tags__icon--tall" src="icons/print.svg" alt="">Print Design</li>
-    </ul>
-
-    <section class="case-section">
-      <h2>Project Brief</h2>
-      <p>For this project, the brief was to design a 12-page brochure that ties typography, image, structure, and pacing together around one cohesive theme. I chose the PlayStation’s console history specifically because it gave me a built-in pacing structure, with five distinct console generations, each with its own visual identity to work with rather than one flat subject stretched across 12 pages.</p>
-      <p>I modeled the layout on tech catalogs and product manuals rather than a typical editorial spread, since that reference gave me a clear precedent for the two things the brochure needed most: a modular type hierarchy that could handle dense spec-style copy without feeling cluttered, and full-bleed photography that let each console generation feel distinct even while sharing the same underlying grid.</p>
-    </section>
-
-    <section class="case-section">
-      <h2>Final Design</h2>
-
-
-      <div class="media">
-        <img src="images/nolimits_1.webp" alt="No Limits brochure cover: PlayStation throughout the years">
-        <img src="images/nolimits_2.webp" alt="The First PlayStation spread">
-        <img src="images/nolimits_3.webp" alt="The Successor spread: PlayStation 2">
-        <img src="images/nolimits_4.webp" alt="A Rare Misstep (At First) spread: PlayStation 3">
-        <img src="images/nolimits_5.webp" alt="Back on Top spread: PlayStation 4">
-        <img src="images/nolimits_6.webp" alt="New Generation spread: PlayStation 5">
+    <!-- Project Brief -->
+    <section class="cs-wrap cs-section">
+      <div class="cs-head">
+        <h2>Project Brief</h2>
+      </div>
+      <div class="cs-text">
+        <p>For this project, the brief was to design a 12-page brochure that ties typography, image, structure, and pacing together around one cohesive theme. I chose the PlayStation&rsquo;s console history specifically because it gave me a built-in pacing structure, with five distinct console generations, each with its own visual identity to work with rather than one flat subject stretched across 12 pages.</p>
+        <p>I modeled the layout on tech catalogs and product manuals rather than a typical editorial spread, since that reference gave me a clear precedent for the two things the brochure needed most: a modular type hierarchy that could handle dense spec-style copy without feeling cluttered, and full-bleed photography that let each console generation feel distinct even while sharing the same underlying grid.</p>
       </div>
     </section>
 
+    <!-- Final Design -->
+    <section class="cs-wrap cs-section">
+      <div class="cs-head">
+        <h2>Final Design</h2>
+      </div>
+
+      <img class="cs-full cs-img cs-fit" src="images/nolimits_1.webp" alt="No Limits brochure cover: PlayStation throughout the years">
+      <img class="cs-full cs-img cs-fit" src="images/nolimits_2.webp" alt="The First PlayStation spread">
+      <img class="cs-full cs-img cs-fit" src="images/nolimits_3.webp" alt="The Successor spread: PlayStation 2">
+      <img class="cs-full cs-img cs-fit" src="images/nolimits_4.webp" alt="A Rare Misstep (At First) spread: PlayStation 3">
+      <img class="cs-full cs-img cs-fit" src="images/nolimits_5.webp" alt="Back on Top spread: PlayStation 4">
+      <img class="cs-full cs-img cs-fit" src="images/nolimits_6.webp" alt="New Generation spread: PlayStation 5">
+    </section>
+
+    <!-- Next case study -->
+    <nav class="cs-wrap cs-next" aria-label="Next case study">
+      <a href="muralwalk.html">
+        <span>
+          <span class="cs-next__label">Next case study</span>
+          <span class="cs-next__title">MuralWalk</span>
+        </span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </nav>
+
   </main>
 
-  <footer class="container">
+  <footer class="cs-wrap">
     <div class="site-footer">
       <span>Alex Donahue</span>
       <div class="site-footer__contact">

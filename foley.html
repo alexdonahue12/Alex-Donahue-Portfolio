@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Matrix | Alex Donahue</title>
-  <meta name="description" content="Matrix: a kinetic typography animation of the red pill and blue pill scene, synced to the original audio.">
+  <title>Foley | Alex Donahue</title>
+  <meta name="description" content="Foley: a motion graphics explainer on the craft of building a film’s sound effects by hand.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,55 +13,67 @@
 </head>
 <body id="top">
 
-  <header class="container">
+  <header class="cs-wrap">
     <nav class="site-nav" aria-label="Main">
       <a class="site-nav__name" href="index.html">Alex Donahue</a>
       <div class="site-nav__links">
-        <a href="index.html#projects">Case studies</a>
+        <a class="cs-nav-secondary" href="index.html#projects">Case studies</a>
         <a class="button" href="mailto:alexjdonahue@charter.net">Let&rsquo;s work together</a>
       </div>
     </nav>
   </header>
 
-  <main class="container">
+  <main>
 
-    <section class="case-hero">
+    <!-- Intro -->
+    <section class="cs-wrap cs-intro">
+      <h1 class="cs-title">Foley</h1>
+      <p class="cs-summary">A motion graphics explainer on the craft of building a film&rsquo;s sound effects by hand.</p>
+
+      <ul class="cs-tags" aria-label="Disciplines">
+        <li><img src="icons/motiongraphics.svg" alt="">Motion Graphics</li>
+        <li><img src="icons/video.svg" alt="">Video</li>
+      </ul>
+    </section>
+
+    <div class="cs-wide cs-hero">
       <img src="images/foley_wide.webp" alt="Foley title">
-    </section>
+    </div>
 
-    <ul class="tags" aria-label="Disciplines">
-      <li><img class="tags__icon tags__icon--tall" src="icons/motiongraphics.svg" alt="">Motion Graphics</li>
-    </ul>
-
-    <section class="case-section">
-      <h2>Project Brief</h2>
-      <p>For this self-initiated project, I set out to make a short motion graphics explainer about 
-        something most people hear in every movie without ever noticing it: Foley, the craft of 
-        building a film’s sound effects from scratch after filming. I chose the topic because it’s 
-        built on a reveal. The punch, the snapping bone, and the galloping horse are rarely what 
-        they sound like. That gave the video a natural structure: hook the viewer with a familiar 
-        movie moment, define the term, and then show the everyday objects behind the sounds.</p>
-      <p>The visual language is a cut-and-paste collage of torn kraft paper, halftone cutouts, and 
-        neon yellow starbursts. The handmade look mirrors the subject: Foley is made by hand from 
-        ordinary objects, so the visuals are too. Each prop pairing is staged as a quick reveal, 
-        so the viewer connects the object to the sound it fakes: celery for a breaking bone, 
-        cornstarch in a leather pouch for snow underfoot, and coconut shells for hooves. The video 
-        closes on a real film fall to land the central point: without Foley, even the biggest scene 
-        falls flat.</p>
-    </section>
-
-    <section class="case-section">
-      <h2>Final Design</h2>
-
-
-      <div class="media">
-        <video class="media__item--video" src="images/Foley.mp4" poster="images/foley_wide.webp" aria-label="Kinetic typography animation of the red pill and blue pill scene from The Matrix" controls playsinline preload="metadata"></video>
+    <!-- Project Brief -->
+    <section class="cs-wrap cs-section">
+      <div class="cs-head">
+        <h2>Project Brief</h2>
+      </div>
+      <div class="cs-text">
+        <p>For this self-initiated project, I set out to make a short motion graphics explainer about something most people hear in every movie without ever noticing it: Foley, the craft of building a film&rsquo;s sound effects from scratch after filming. I chose the topic because it&rsquo;s built on a reveal. The punch, the snapping bone, and the galloping horse are rarely what they sound like. That gave the video a natural structure: hook the viewer with a familiar movie moment, define the term, and then show the everyday objects behind the sounds.</p>
+        <p>The visual language is a cut-and-paste collage of torn kraft paper, halftone cutouts, and neon yellow starbursts. The handmade look mirrors the subject: Foley is made by hand from ordinary objects, so the visuals are too. Each prop pairing is staged as a quick reveal, so the viewer connects the object to the sound it fakes: celery for a breaking bone, cornstarch in a leather pouch for snow underfoot, and coconut shells for hooves. The video closes on a real film fall to land the central point: without Foley, even the biggest scene falls flat.</p>
       </div>
     </section>
 
+    <!-- Final Design -->
+    <section class="cs-wrap cs-section">
+      <div class="cs-head">
+        <h2>Final Design</h2>
+      </div>
+
+      <video class="cs-full cs-img cs-video" src="images/Foley.mp4" poster="images/foley_wide.webp" aria-label="Foley motion graphics explainer video" controls playsinline preload="metadata"></video>
+    </section>
+
+    <!-- Next case study -->
+    <nav class="cs-wrap cs-next" aria-label="Next case study">
+      <a href="wild-boar.html">
+        <span>
+          <span class="cs-next__label">Next case study</span>
+          <span class="cs-next__title">Wild Boar</span>
+        </span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </nav>
+
   </main>
 
-  <footer class="container">
+  <footer class="cs-wrap">
     <div class="site-footer">
       <span>Alex Donahue</span>
       <div class="site-footer__contact">
